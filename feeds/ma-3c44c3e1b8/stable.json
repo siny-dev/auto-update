@@ -4,23 +4,32 @@
   "app_id": "ma-3c44c3e1b8",
   "app_code": "ma-3c44c3e1b8",
   "package_name": "com.siny.apps.ma_3c44c3e1b8",
-  "version": "1.0.044",
-  "version_code": 1031,
-  "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.044-1031/MA-1.0.044-1031.apk",
-  "sha256": "c462daad0912b5e132d7d225fbef36bcbd58b3e35c3bde870f2dc4e126894fcb",
-  "release_tag": "candidate-ma-3c44c3e1b8-v1.0.044-1031",
+  "version": "1.0.049",
+  "version_code": 1036,
+  "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.049-1036/MA-1.0.049-1036.apk",
+  "sha256": "dd9b346d2d718b2bf897a2ac2ccb3b8fbcbeda6ef19d5331ae3830e4b53ea124",
+  "release_tag": "candidate-ma-3c44c3e1b8-v1.0.049-1036",
   "rollback_versions": [
+    {
+      "version": "1.0.044",
+      "source_version_code": 1031,
+      "version_code": 1037,
+      "source_ref": "841a9f33743bac2efc8798cbbda463dbcf559f6f",
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.044-1037/MA-1.0.044-1037.apk",
+      "sha256": "6e970bbee2059e87d1e3cb490d2a9fcf2c1bac6818e698e800e796d5db302dd9",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.044-1037"
+    },
     {
       "version": "1.0.042",
       "source_version_code": 1029,
-      "version_code": 1032,
+      "version_code": 1038,
       "source_ref": "10fc9e07480eabcfcf5576dfab95c04e768fa60a",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.042-1032/MA-1.0.042-1032.apk",
-      "sha256": "10b64d7554b74e944ee648ae5cdbeff16c3c6b6b40696e4113d221ccf05c2d2b",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.042-1032"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.042-1038/MA-1.0.042-1038.apk",
+      "sha256": "18e84da63d04943c59abcb1af5106730253ecf69d4df86744d359d59fcabed0d",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.042-1038"
     }
   ],
   "stable_source_version_code": 1021,
-  "source_ref": "841a9f33743bac2efc8798cbbda463dbcf559f6f",
-  "source_version_code": 1031
+  "source_ref": "86468e29b596c13a3680566d97d28e6553977cf6",
+  "source_version_code": 1036
 }
