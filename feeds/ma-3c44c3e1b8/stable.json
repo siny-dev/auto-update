@@ -139,5 +139,16 @@
   ],
   "stable_source_version_code": 1021,
   "source_ref": "5778cb79e0b602c298cffa6dea71579c3ca78506",
-  "source_version_code": 1141
+  "source_version_code": 1141,
+  "emergency_patch": {
+    "enabled": true,
+    "mandatory": true,
+    "version": "1.0.068",
+    "version_code": 1156,
+    "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.068-1156/MA-1.0.068-1156.apk",
+    "sha256": "ee25b2b106efe8c53905cb90d080a99ee9063985e86669a623c552512e31b23e",
+    "release_tag": "candidate-ma-3c44c3e1b8-v1.0.068-1156",
+    "message": "mandatory-update-recovery",
+    "source_version_code": 1141
+  }
 }
