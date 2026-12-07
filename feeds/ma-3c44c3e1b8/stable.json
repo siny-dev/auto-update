@@ -4,158 +4,167 @@
   "app_id": "ma-3c44c3e1b8",
   "app_code": "ma-3c44c3e1b8",
   "package_name": "com.siny.apps.ma_3c44c3e1b8",
-  "version": "1.0.070",
-  "version_code": 1173,
-  "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.070-1173/MA-1.0.070-1173.apk",
-  "sha256": "82d9e1b7aa5dad9771e56fa205bf95285b148e54d0f110efa2d46f4391126f34",
-  "release_tag": "candidate-ma-3c44c3e1b8-v1.0.070-1173",
+  "version": "1.0.071",
+  "version_code": 1190,
+  "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.071-1190/MA-1.0.071-1190.apk",
+  "sha256": "d68857d5f5e48f7d1ecfea5d3e038f9347ab891c5d3849d856c969f7856b0bf3",
+  "release_tag": "candidate-ma-3c44c3e1b8-v1.0.071-1190",
   "rollback_versions": [
+    {
+      "version": "1.0.070",
+      "source_version_code": 1173,
+      "version_code": 1191,
+      "source_ref": "ec6a35292473692e96f819f519c4d36a55bc321c",
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.070-1191/MA-1.0.070-1191.apk",
+      "sha256": "d532c4001746cef5502b0740821e7ceea947c6f70262a118801f1be156ea78e4",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.070-1191"
+    },
     {
       "version": "1.0.069",
       "source_version_code": 1157,
-      "version_code": 1174,
+      "version_code": 1192,
       "source_ref": "826ca09a105607790105505cc5d49c5aaf09df95",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.069-1174/MA-1.0.069-1174.apk",
-      "sha256": "81de7581a672c23f5c13b3961c255d8a78755ef2f3be9bbec3422b50512be718",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.069-1174"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.069-1192/MA-1.0.069-1192.apk",
+      "sha256": "4ecabd9e118705ab22d0918ca65659d68ad65937dec918982689fb2de11b794d",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.069-1192"
     },
     {
       "version": "1.0.068",
       "source_version_code": 1141,
-      "version_code": 1175,
+      "version_code": 1193,
       "source_ref": "5778cb79e0b602c298cffa6dea71579c3ca78506",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.068-1175/MA-1.0.068-1175.apk",
-      "sha256": "95438f3f579f0585769b25c85d09c54e2308d6adfe7c730fba4333bcf4de3e3f",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.068-1175"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.068-1193/MA-1.0.068-1193.apk",
+      "sha256": "2507b52463faf9d3af4dece36103142e7af829203bf0be7929de1e72eab7159c",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.068-1193"
     },
     {
       "version": "1.0.067",
       "source_version_code": 1127,
-      "version_code": 1176,
+      "version_code": 1194,
       "source_ref": "6e2aa34cbcbdfada92f07fd35e30c509ef0698b9",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.067-1176/MA-1.0.067-1176.apk",
-      "sha256": "41b463d411be905649b7f63f44cd86f7f92583b687ae8c45cee7eecb85657040",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.067-1176"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.067-1194/MA-1.0.067-1194.apk",
+      "sha256": "7e06a01ee73a7a942e19e027fc78e707fb144895b7b448027d677291f7a28b5d",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.067-1194"
     },
     {
       "version": "1.0.066",
       "source_version_code": 1114,
-      "version_code": 1177,
+      "version_code": 1195,
       "source_ref": "6aeb2452a37ff1ad9f5f6a77ee6fafa6a746302a",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.066-1177/MA-1.0.066-1177.apk",
-      "sha256": "dccd255ad1d7726ae513cffc93657726df43556407e56bbbe6fc809f62a9b5aa",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.066-1177"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.066-1195/MA-1.0.066-1195.apk",
+      "sha256": "af34bd579297a40877d6896700348bfead6319c4c82ef4976976d40420b35d5d",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.066-1195"
     },
     {
       "version": "1.0.065",
       "source_version_code": 1102,
-      "version_code": 1178,
+      "version_code": 1196,
       "source_ref": "346dc83c5c95daa7e6cfc1ba0eefcbd13a0832e0",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.065-1178/MA-1.0.065-1178.apk",
-      "sha256": "820a11384856773f6b22e75e3dbc76199b60ba665c8da0f035eff43a7cd8392b",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.065-1178"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.065-1196/MA-1.0.065-1196.apk",
+      "sha256": "6ba96ee38fdc4b8dfbd4b37677aa9fbf8630bed0a8feb23e7f7060327cfe5b47",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.065-1196"
     },
     {
       "version": "1.0.063",
       "source_version_code": 1090,
-      "version_code": 1179,
+      "version_code": 1197,
       "source_ref": "9d5048372f2fdf1753091b02930f1db0507f9d6c",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.063-1179/MA-1.0.063-1179.apk",
-      "sha256": "8b2ce6405dc3b8333f614dd04a298421bdbef3a1c72719704551d45727ef19a0",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.063-1179"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.063-1197/MA-1.0.063-1197.apk",
+      "sha256": "cb3d3050c471c7b94ebb716943d5f01d06b8d0eb1ea7d51c84d8fe3473ff4de0",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.063-1197"
     },
     {
       "version": "1.0.062",
       "source_version_code": 1080,
-      "version_code": 1180,
+      "version_code": 1198,
       "source_ref": "ab878ee0bac16441edd270049008e806ef3ee769",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.062-1180/MA-1.0.062-1180.apk",
-      "sha256": "5d20567847bb19233917b24059792a0a57846de8152db80c28431ca36bf2ed1b",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.062-1180"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.062-1198/MA-1.0.062-1198.apk",
+      "sha256": "002c3223a588b7fe8711003cb24d8343be17e88cc4a793a8dd9155e08bbbea23",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.062-1198"
     },
     {
       "version": "1.0.060",
       "source_version_code": 1071,
-      "version_code": 1181,
+      "version_code": 1199,
       "source_ref": "438e6909a0861eccc089e41fbfa58a0f4bc32b4b",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.060-1181/MA-1.0.060-1181.apk",
-      "sha256": "1434f6ee6039865c3f32d35117ba881266d08cb335fcf2cc7b7a177515cf78c2",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.060-1181"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.060-1199/MA-1.0.060-1199.apk",
+      "sha256": "1c6eac3a3f474f8e387bc49637dfff2b81bc16f0d29541a653b8b7434358bd23",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.060-1199"
     },
     {
       "version": "1.0.058",
       "source_version_code": 1062,
-      "version_code": 1182,
+      "version_code": 1200,
       "source_ref": "7c6c916137bd5d656b2525704bb90768826503e7",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.058-1182/MA-1.0.058-1182.apk",
-      "sha256": "cfde857570190ada9d02a3b524ce22d09c3f1744c94e67cc457790e809e163f0",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.058-1182"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.058-1200/MA-1.0.058-1200.apk",
+      "sha256": "13ee682382a0ffccaeb93a5a76d8bc85dd6e5b542a0d3fa3160322256629e451",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.058-1200"
     },
     {
       "version": "1.0.057",
       "source_version_code": 1055,
-      "version_code": 1183,
+      "version_code": 1201,
       "source_ref": "18c3f8ccf8b24629a3a439cc05cd391a3bd43c57",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.057-1183/MA-1.0.057-1183.apk",
-      "sha256": "f35f9f1b16bfeaabaa9ac2594233684c3872e9a62e4d0b0236182790fef9295f",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.057-1183"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.057-1201/MA-1.0.057-1201.apk",
+      "sha256": "a0283a8251216d134008d60ce7ca591f217b405c314b4a10d521336f4b595d6f",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.057-1201"
     },
     {
       "version": "1.0.055",
       "source_version_code": 1048,
-      "version_code": 1184,
+      "version_code": 1202,
       "source_ref": "be8475c8dfa4a93bf3e4b05d9354a8b087f5e845",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.055-1184/MA-1.0.055-1184.apk",
-      "sha256": "0f156ef90fd03cab2fda28952edc4ee232666d67f98a2aaa82d6e51d0f2241d6",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.055-1184"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.055-1202/MA-1.0.055-1202.apk",
+      "sha256": "2f734fbcd5d2bcd455cb2babdddd2c13c743b04d3272028283288fe4566587c9",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.055-1202"
     },
     {
       "version": "1.0.054",
       "source_version_code": 1043,
-      "version_code": 1185,
+      "version_code": 1203,
       "source_ref": "64a1d762e1cf234e3df5a72ca462b1f9966bd6c2",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.054-1185/MA-1.0.054-1185.apk",
-      "sha256": "4d52c57e9d24ff27334385100ed8d967a7d4c3954b35ffbd1a1cd1024da580e3",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.054-1185"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.054-1203/MA-1.0.054-1203.apk",
+      "sha256": "3663699247cc72b2f3af0ef91ec7e2c9cf8e2144ca1cf287ee4e00ad1219cfb9",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.054-1203"
     },
     {
       "version": "1.0.050",
       "source_version_code": 1039,
-      "version_code": 1186,
+      "version_code": 1204,
       "source_ref": "a865b336a707a11fd7e91898fc1722fc3d2ceeba",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.050-1186/MA-1.0.050-1186.apk",
-      "sha256": "ec39536fdc1708c62a73bbdf92a932f82be0eda1ef4c69c9364a803739209d57",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.050-1186"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.050-1204/MA-1.0.050-1204.apk",
+      "sha256": "c846e95b7945c455480bc92ec3f77079d09cf6333b8545205f85965a8eed8713",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.050-1204"
     },
     {
       "version": "1.0.049",
       "source_version_code": 1036,
-      "version_code": 1187,
+      "version_code": 1205,
       "source_ref": "86468e29b596c13a3680566d97d28e6553977cf6",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.049-1187/MA-1.0.049-1187.apk",
-      "sha256": "08d785cf7bd1cc165de288c56241906f35189ac035aac6f49c5d3d18fd5982cc",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.049-1187"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.049-1205/MA-1.0.049-1205.apk",
+      "sha256": "60984ee4f47129d640d839d96a276e2934d140e182c022927bb705834ddcf00b",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.049-1205"
     },
     {
       "version": "1.0.044",
       "source_version_code": 1031,
-      "version_code": 1188,
+      "version_code": 1206,
       "source_ref": "841a9f33743bac2efc8798cbbda463dbcf559f6f",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.044-1188/MA-1.0.044-1188.apk",
-      "sha256": "35185a2027ed767fd486fa13fe697bfc99d9e7a443f8a9df8784d53328bfa388",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.044-1188"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.044-1206/MA-1.0.044-1206.apk",
+      "sha256": "318c210d70d145660130224b7ba7c7c38f0230eb6d92c0288be150f077b19c50",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.044-1206"
     },
     {
       "version": "1.0.042",
       "source_version_code": 1029,
-      "version_code": 1189,
+      "version_code": 1207,
       "source_ref": "10fc9e07480eabcfcf5576dfab95c04e768fa60a",
-      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.042-1189/MA-1.0.042-1189.apk",
-      "sha256": "07c123fffa918ca6eb4c2fed3991dbf18259f89779b8193eb9fd220c218e5480",
-      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.042-1189"
+      "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.042-1207/MA-1.0.042-1207.apk",
+      "sha256": "f3027c21c4fd43dd1f814fd704d45eb1e2e461ec3eec574baca79e50e18b8048",
+      "release_tag": "candidate-ma-3c44c3e1b8-v1.0.042-1207"
     }
   ],
   "stable_source_version_code": 1021,
-  "source_ref": "ec6a35292473692e96f819f519c4d36a55bc321c",
-  "source_version_code": 1173
+  "source_ref": "74178c6e9ea093b3cde43c1a9d0efd59ae09124a",
+  "source_version_code": 1190
 }
