@@ -332,12 +332,12 @@
   "emergency_patch": {
     "enabled": true,
     "mandatory": true,
-    "version": "1.0.106",
-    "version_code": 1720,
-    "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.106-1720/MA-1.0.106-1720.apk",
-    "sha256": "2a7e96c5a797f24b1deda0624c743b63fb13523fd8d6f0eb34ae5690fd2f2500",
-    "release_tag": "candidate-ma-3c44c3e1b8-v1.0.106-1720",
-    "message": "Allow only one API credential editor",
-    "source_version_code": 1720
+    "version": "1.0.107",
+    "version_code": 1721,
+    "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.107-1721/MA-1.0.107-1721.apk",
+    "sha256": "0525fab13300eba5adc2bbc73947743dbd51e2e674cf8b5dfba8626092ddf65f",
+    "release_tag": "candidate-ma-3c44c3e1b8-v1.0.107-1721",
+    "message": "Simplify MA API key settings",
+    "source_version_code": 1721
   }
 }
