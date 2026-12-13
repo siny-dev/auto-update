@@ -332,12 +332,12 @@
   "emergency_patch": {
     "enabled": true,
     "mandatory": true,
-    "version": "1.0.100",
-    "version_code": 1714,
-    "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.100-1714/MA-1.0.100-1714.apk",
-    "sha256": "25360819d68f656bf568b5901a29e3761f0e7f9cbae3e8770c8931a6e728889f",
-    "release_tag": "candidate-ma-3c44c3e1b8-v1.0.100-1714",
-    "message": "Restore MA 1.0.100 on existing installations through the mandatory recovery feed",
-    "source_version_code": 1678
+    "version": "1.0.101",
+    "version_code": 1715,
+    "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.101-1715/MA-1.0.101-1715.apk",
+    "sha256": "441a97dd7d8ea192b9bf0b54999fc298177e33b8fe2f38b3a9176da2e677f746",
+    "release_tag": "candidate-ma-3c44c3e1b8-v1.0.101-1715",
+    "message": "Restore automatic relaunch after Android 14 package update",
+    "source_version_code": 1715
   }
 }
