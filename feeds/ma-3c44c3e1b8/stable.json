@@ -332,12 +332,12 @@
   "emergency_patch": {
     "enabled": true,
     "mandatory": true,
-    "version": "1.0.105",
-    "version_code": 1719,
-    "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.105-1719/MA-1.0.105-1719.apk",
-    "sha256": "b9b7b22c6458dd1a3b966a84c3b4a89b65de7fbf442bb41fbd27737a4b833ccf",
-    "release_tag": "candidate-ma-3c44c3e1b8-v1.0.105-1719",
-    "message": "Simplify settings and make credential rows open only their editor",
-    "source_version_code": 1719
+    "version": "1.0.106",
+    "version_code": 1720,
+    "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.106-1720/MA-1.0.106-1720.apk",
+    "sha256": "2a7e96c5a797f24b1deda0624c743b63fb13523fd8d6f0eb34ae5690fd2f2500",
+    "release_tag": "candidate-ma-3c44c3e1b8-v1.0.106-1720",
+    "message": "Allow only one API credential editor",
+    "source_version_code": 1720
   }
 }
