@@ -332,12 +332,12 @@
   "emergency_patch": {
     "enabled": true,
     "mandatory": true,
-    "version": "1.0.104",
-    "version_code": 1718,
-    "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.104-1718/MA-1.0.104-1718.apk",
-    "sha256": "94118eddbf9b21850f61a3d5caf8dbfe5bb1cac784b7e955d19d75841da93e22",
-    "release_tag": "candidate-ma-3c44c3e1b8-v1.0.104-1718",
-    "message": "MA settings now show compact Gemini and NAVER API credential status",
-    "source_version_code": 1718
+    "version": "1.0.105",
+    "version_code": 1719,
+    "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.105-1719/MA-1.0.105-1719.apk",
+    "sha256": "b9b7b22c6458dd1a3b966a84c3b4a89b65de7fbf442bb41fbd27737a4b833ccf",
+    "release_tag": "candidate-ma-3c44c3e1b8-v1.0.105-1719",
+    "message": "Simplify settings and make credential rows open only their editor",
+    "source_version_code": 1719
   }
 }
