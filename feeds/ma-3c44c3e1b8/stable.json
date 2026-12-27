@@ -4,11 +4,11 @@
   "app_id": "ma-3c44c3e1b8",
   "app_code": "ma-3c44c3e1b8",
   "package_name": "com.siny.apps.ma_3c44c3e1b8",
-  "version": "1.0.123",
-  "version_code": 2233,
-  "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.123-2233/MA-1.0.123-2233.apk",
-  "sha256": "34121175ee3d80ab26535708d44dafa36f1cce07ca532976174f52d8e6af3bb5",
-  "release_tag": "candidate-ma-3c44c3e1b8-v1.0.123-2233",
+  "version": "1.0.124",
+  "version_code": 2280,
+  "apk_url": "https://github.com/siny-dev/auto-update/releases/download/candidate-ma-3c44c3e1b8-v1.0.124-2280/MA-1.0.124-2280.apk",
+  "sha256": "7f4a24f590bc1310dec42c3dda553a0a9c5b05bebeecc113cd3309568f952133",
+  "release_tag": "candidate-ma-3c44c3e1b8-v1.0.124-2280",
   "rollback_versions": [
     {
       "version": "1.0.122",
@@ -426,6 +426,6 @@
     }
   ],
   "stable_source_version_code": 1021,
-  "source_ref": "e417d0e2ef8444a03090a818e6ee1e08ab6c7856",
-  "source_version_code": 2233
+  "source_ref": "bc3ee351b8b55882b7b74b3b299a66703719d7aa",
+  "source_version_code": 2280
 }
